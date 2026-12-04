@@ -51,18 +51,4 @@
 
 **PackageFile:** `package.json`
 
-**Dependencies:**
-
-- Runtime:
-  - TBD — Art Lib CLI infrastructure packages (commander wrapper, config, logger, operations); PLANNED with the Art Lib plan.
-  - TBD — Opencode libraries for talking to Opencode sessions (candidate: `@opencode-ai/sdk`; to be confirmed).
-
-- Dev:
-  - Package Dependency Set: CLI Development
-
-**Scaffolders:**
-
-- Scaffolder Skeleton: CLI Package
-- Scaffolder Skeleton: Package Common
-
 **License:** License: Noodlestan 2026 MIT

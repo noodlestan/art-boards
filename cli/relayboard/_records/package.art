@@ -52,22 +52,4 @@
 
 **PackageFile:** `package.json`
 
-**Dependencies:**
-
-- Runtime:
-  - TBD — Art Lib CLI infrastructure packages (commander wrapper, config, logger, operations); PLANNED with the Art Lib plan.
-
-- Dev:
-  - Package Dependency Set: CLI Development
-
-**Scripts:**
-
-- Package Script Set: CLI Build
-- Package Script Set: Common Scripts
-
-**Scaffolders:**
-
-- Scaffolder Skeleton: CLI Package
-- Scaffolder Skeleton: Package Common
-
 **License:** License: Noodlestan 2026 MIT
