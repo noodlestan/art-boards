@@ -110,6 +110,7 @@ Run from the repository root (monorepo):
 
 ```bash
 npm run lint # prettier check
+npm run peer:check # enforces Noodlestan commons conventions
 ```
 
 `npm run ci` lands with the package build tooling.
